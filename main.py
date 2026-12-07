@@ -21,8 +21,10 @@ SPOT = 48705          # spot at 09:18 UTC, 7 Dec
 WASHOUT_LOW = 40833   # capitulation low, 5 Dec
 SHELF = 50855         # 3 Dec low; breakdown shelf, trapped dip-buyers
 SMA7 = 50741          # seven-day average of daily closes
-HANDLE = 50000        # round-number resistance, first test since 3 Dec
+HANDLE = 50000        # round-number resistance, first test since 3 Dec; the call sits just under it
 DAY_HIGH = 48755      # intraday high so far today
+# A +10.8% bounce day rarely closes at its high: late profit-taking
+# into the $50,000 handle is the base case for the final hours.
 MORNING_DIP = 47742   # deepest intraday pullback today (07:30 UTC)
 
 # The call: short-covering carries price into its first test of the
